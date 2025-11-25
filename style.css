@@ -1,0 +1,35 @@
+input
+{
+border:double hotpink;
+border-width:4px;
+}
+
+h2::first-letter
+{
+color: lightgreen;
+}
+ul>li
+{
+    color:lightpink ;
+    font-weight:bold;
+}
+#Demo::after
+{
+    content:'⛳';
+}
+#Demo2::after
+{
+    content:'⚽';
+}
+
+a:hover
+{
+    font-size: 30px;
+    color: lightblue;
+}
+
+input[type="number"] :focus
+{
+    background-color: lightgreen;
+    width: 80px; ;
+}
